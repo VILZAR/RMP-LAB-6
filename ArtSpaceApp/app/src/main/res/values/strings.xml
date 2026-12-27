@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ArtSpaceApp</string>
+    <string name="roses">Roses</string>
+    <string name="van_gogh">Vincent van Gogh (1890)</string>
+    <string name="chrysanthemums">Bouquet of Chrysanthemums</string>
+    <string name="renoir">Auguste Renoir (1881)</string>
+    <string name="summer_flowers">Summer Flowers</string>
+    <string name="fantin_latour">Henri Fantin-Latour (1880)</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+</resources>
